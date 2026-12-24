@@ -10,6 +10,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0014-longest-common-prefix](https://github.com/lavanyagoyal08/LEETCODE/tree/master/0014-longest-common-prefix) |
 | [0125-valid-palindrome](https://github.com/lavanyagoyal08/LEETCODE/tree/master/0125-valid-palindrome) |
+| [0205-isomorphic-strings](https://github.com/lavanyagoyal08/LEETCODE/tree/master/0205-isomorphic-strings) |
 ## Array
 |  |
 | ------- |
@@ -18,4 +19,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0014-longest-common-prefix](https://github.com/lavanyagoyal08/LEETCODE/tree/master/0014-longest-common-prefix) |
+## Hash Table
+|  |
+| ------- |
+| [0205-isomorphic-strings](https://github.com/lavanyagoyal08/LEETCODE/tree/master/0205-isomorphic-strings) |
 <!---LeetCode Topics End-->
