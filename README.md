@@ -5,6 +5,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0125-valid-palindrome](https://github.com/lavanyagoyal08/LEETCODE/tree/master/0125-valid-palindrome) |
+| [0189-rotate-array](https://github.com/lavanyagoyal08/LEETCODE/tree/master/0189-rotate-array) |
 ## String
 |  |
 | ------- |
@@ -18,6 +19,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0014-longest-common-prefix](https://github.com/lavanyagoyal08/LEETCODE/tree/master/0014-longest-common-prefix) |
+| [0189-rotate-array](https://github.com/lavanyagoyal08/LEETCODE/tree/master/0189-rotate-array) |
 ## Trie
 |  |
 | ------- |
@@ -52,6 +54,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Math
 |  |
 | ------- |
+| [0189-rotate-array](https://github.com/lavanyagoyal08/LEETCODE/tree/master/0189-rotate-array) |
 | [0509-fibonacci-number](https://github.com/lavanyagoyal08/LEETCODE/tree/master/0509-fibonacci-number) |
 ## Dynamic Programming
 |  |
