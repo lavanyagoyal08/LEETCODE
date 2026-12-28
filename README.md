@@ -20,6 +20,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0014-longest-common-prefix](https://github.com/lavanyagoyal08/LEETCODE/tree/master/0014-longest-common-prefix) |
 | [0189-rotate-array](https://github.com/lavanyagoyal08/LEETCODE/tree/master/0189-rotate-array) |
+| [0268-missing-number](https://github.com/lavanyagoyal08/LEETCODE/tree/master/0268-missing-number) |
 | [0485-max-consecutive-ones](https://github.com/lavanyagoyal08/LEETCODE/tree/master/0485-max-consecutive-ones) |
 | [1752-check-if-array-is-sorted-and-rotated](https://github.com/lavanyagoyal08/LEETCODE/tree/master/1752-check-if-array-is-sorted-and-rotated) |
 ## Trie
@@ -31,11 +32,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0205-isomorphic-strings](https://github.com/lavanyagoyal08/LEETCODE/tree/master/0205-isomorphic-strings) |
 | [0242-valid-anagram](https://github.com/lavanyagoyal08/LEETCODE/tree/master/0242-valid-anagram) |
+| [0268-missing-number](https://github.com/lavanyagoyal08/LEETCODE/tree/master/0268-missing-number) |
 | [0451-sort-characters-by-frequency](https://github.com/lavanyagoyal08/LEETCODE/tree/master/0451-sort-characters-by-frequency) |
 ## Sorting
 |  |
 | ------- |
 | [0242-valid-anagram](https://github.com/lavanyagoyal08/LEETCODE/tree/master/0242-valid-anagram) |
+| [0268-missing-number](https://github.com/lavanyagoyal08/LEETCODE/tree/master/0268-missing-number) |
 | [0451-sort-characters-by-frequency](https://github.com/lavanyagoyal08/LEETCODE/tree/master/0451-sort-characters-by-frequency) |
 ## String Matching
 |  |
@@ -57,6 +60,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0189-rotate-array](https://github.com/lavanyagoyal08/LEETCODE/tree/master/0189-rotate-array) |
+| [0268-missing-number](https://github.com/lavanyagoyal08/LEETCODE/tree/master/0268-missing-number) |
 | [0509-fibonacci-number](https://github.com/lavanyagoyal08/LEETCODE/tree/master/0509-fibonacci-number) |
 ## Dynamic Programming
 |  |
@@ -70,4 +74,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0509-fibonacci-number](https://github.com/lavanyagoyal08/LEETCODE/tree/master/0509-fibonacci-number) |
+## Binary Search
+|  |
+| ------- |
+| [0268-missing-number](https://github.com/lavanyagoyal08/LEETCODE/tree/master/0268-missing-number) |
+## Bit Manipulation
+|  |
+| ------- |
+| [0268-missing-number](https://github.com/lavanyagoyal08/LEETCODE/tree/master/0268-missing-number) |
 <!---LeetCode Topics End-->
