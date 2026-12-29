@@ -4,6 +4,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Two Pointers
 |  |
 | ------- |
+| [0026-remove-duplicates-from-sorted-array](https://github.com/lavanyagoyal08/LEETCODE/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0125-valid-palindrome](https://github.com/lavanyagoyal08/LEETCODE/tree/master/0125-valid-palindrome) |
 | [0189-rotate-array](https://github.com/lavanyagoyal08/LEETCODE/tree/master/0189-rotate-array) |
 ## String
@@ -19,6 +20,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0014-longest-common-prefix](https://github.com/lavanyagoyal08/LEETCODE/tree/master/0014-longest-common-prefix) |
+| [0026-remove-duplicates-from-sorted-array](https://github.com/lavanyagoyal08/LEETCODE/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0189-rotate-array](https://github.com/lavanyagoyal08/LEETCODE/tree/master/0189-rotate-array) |
 | [0268-missing-number](https://github.com/lavanyagoyal08/LEETCODE/tree/master/0268-missing-number) |
 | [0485-max-consecutive-ones](https://github.com/lavanyagoyal08/LEETCODE/tree/master/0485-max-consecutive-ones) |
